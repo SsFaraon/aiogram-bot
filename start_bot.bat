@@ -1,0 +1,9 @@
+@echo off
+echo Запуск TeamGG бота...
+echo.
+echo Установка зависимостей...
+pip install python-telegram-bot==20.3
+echo.
+echo Запуск бота...
+python telegram_bot.py
+pause
